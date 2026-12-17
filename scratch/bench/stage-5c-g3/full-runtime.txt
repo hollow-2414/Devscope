@@ -1,0 +1,5 @@
+JAVA_HOME=C:\Users\amank\.jdks\ms-21.0.12
+JAVA=Microsoft OpenJDK 21.0.12
+JAVAC=21.0.12
+MAVEN=Apache Maven 3.9.16
+JVM_FLAGS=-Xms1g -Xmx1g -XX:+UseG1GC

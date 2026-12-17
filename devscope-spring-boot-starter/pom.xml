@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>io.devscope</groupId>
+    <artifactId>devscope-parent</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+  </parent>
+
+  <artifactId>devscope-spring-boot-starter</artifactId>
+  <packaging>jar</packaging>
+
+  <name>DevScope Spring Boot Starter</name>
+  <description>Starter for integrating DevScope local-first runtime capture into Spring Boot 3.4.x applications</description>
+
+  <dependencies>
+    <dependency>
+      <groupId>io.devscope</groupId>
+      <artifactId>devscope-api</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.devscope</groupId>
+      <artifactId>devscope-core</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.devscope</groupId>
+      <artifactId>devscope-evidence</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.devscope</groupId>
+      <artifactId>devscope-storage</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.devscope</groupId>
+      <artifactId>devscope-spring-boot-autoconfigure</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.devscope</groupId>
+      <artifactId>devscope-invariants</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter</artifactId>
+    </dependency>
+  </dependencies>
+</project>

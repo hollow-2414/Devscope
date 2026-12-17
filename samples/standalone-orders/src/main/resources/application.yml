@@ -1,0 +1,24 @@
+spring:
+  main:
+    web-application-type: none
+
+devscope:
+  enabled: true
+  mode: DEVELOPMENT
+  service:
+    name: standalone-orders
+    environment: local
+  storage:
+    directory: ./devscope-data
+  capture:
+    include-request-bodies: false
+    include-response-bodies: false
+    include-sql-bind-values: false
+    include-message-bodies: false
+  privacy:
+    allowlisted-attributes:
+      - previousState
+      - newState
+      - item_count
+      - order_id
+      - expected_items

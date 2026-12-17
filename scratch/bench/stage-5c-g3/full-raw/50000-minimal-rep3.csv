@@ -1,0 +1,16 @@
+entries,shape,repetition,query,status,p50_ns,p95_ns,p99_ns,mean_ns,min_ns,max_ns,allocation_supported,alloc_bytes_per_query,gc_supported,gc_collections_delta,gc_millis_delta,samples,warmups,checksum
+50000,minimal,3,firstPage,OK,6164000,9958600,13259300,6880084,5478400,27899200,true,1067249,true,3,35,1000,10,-7881549408273030527
+50000,minimal,3,eventId,OK,132500,278400,467300,163123,116800,1043300,true,19498,true,0,0,1000,10,550027756574092673
+50000,minimal,3,bundleId,OK,120500,206800,324200,135441,115600,648400,true,19106,true,0,0,1000,10,-4564398606935906047
+50000,minimal,3,traceId,NOT_APPLICABLE,,,,,,,,,,,,,,
+50000,minimal,3,transactionId,NOT_APPLICABLE,,,,,,,,,,,,,,
+50000,minimal,3,correlationId,NOT_APPLICABLE,,,,,,,,,,,,,,
+50000,minimal,3,entityType,NOT_APPLICABLE,,,,,,,,,,,,,,
+50000,minimal,3,entityId,NOT_APPLICABLE,,,,,,,,,,,,,,
+50000,minimal,3,eventType,OK,5916400,9866200,13984000,6680567,5356200,26582000,true,1063461,true,2,15,1000,10,-7881549408273030527
+50000,minimal,3,serviceName,OK,5583400,5993500,6541600,5636908,5330500,13286500,true,1063050,true,1,8,1000,10,-7881549408273030527
+50000,minimal,3,timeRange,OK,5756100,6248700,6690900,5828756,5440500,13943800,true,1069053,true,2,14,1000,10,-6447856583642586495
+50000,minimal,3,combined,NOT_APPLICABLE,,,,,,,,,,,,,,
+50000,minimal,3,pagination,OK,27900900,32393700,37987300,28451751,26731500,44652200,true,5333604,true,9,62,1000,10,-7772070011031559167
+50000,minimal,3,bundleReplay,OK,231300,294400,388900,240250,216000,687700,true,30017,true,0,0,1000,10,-4564398606935906047
+# lifecycle,write_and_seal_ms=3089.016,segment_recovery_ms=543.403,index_rebuild_ms=1317.424,query_service_construction_ms=3.382

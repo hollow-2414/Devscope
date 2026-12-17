@@ -1,0 +1,1 @@
+RESULT entries=100000 shape=full rep=-1 emptyUsed=736032 preSnapshotUsed=117921040 publishedUsed=163923144 preSnapshotDelta=117185008 publishedDelta=163187112 preBytesPerEntry=1171.850 publishedBytesPerEntry=1631.871 entryRefs=100000 eventIdKeys=100000 bundleKeys=100000 traceKeys=100000 transactionKeys=100000 correlationKeys=100000 entityKeys=100000

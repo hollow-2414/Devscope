@@ -1,0 +1,2 @@
+status,java_runtime,maven_version,measurements
+NOT_RUN,"OpenJDK 21.0.12 Microsoft","Apache Maven 3.9.16","Stopped before benchmark execution because the required 1000-sample x 5-repetition matrix was not practically bounded"

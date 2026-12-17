@@ -1,0 +1,6 @@
+io.devscope.spring.boot.autoconfigure.config.DevScopeAutoConfiguration
+io.devscope.spring.boot.autoconfigure.config.DevScopeWebAutoConfiguration
+io.devscope.spring.boot.autoconfigure.config.DevScopeTransactionAutoConfiguration
+io.devscope.spring.boot.autoconfigure.config.DevScopeAopAndAsyncAutoConfiguration
+io.devscope.spring.boot.autoconfigure.config.DevScopeJdbcAutoConfiguration
+io.devscope.spring.boot.autoconfigure.config.DevScopeKafkaAutoConfiguration

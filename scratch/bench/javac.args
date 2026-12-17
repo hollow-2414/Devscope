@@ -1,0 +1,9 @@
+-encoding
+UTF-8
+--release
+21
+--class-path
+C:\Users\amank\Desktop\developer_project\scratch\bench\classes;C:\Users\amank\Desktop\developer_project\devscope-storage\target\devscope-storage-0.1.0-SNAPSHOT.jar;C:\Users\amank\Desktop\developer_project\devscope-evidence\target\devscope-evidence-0.1.0-SNAPSHOT.jar;C:\Users\amank\Desktop\developer_project\devscope-core\target\devscope-core-0.1.0-SNAPSHOT.jar;C:\Users\amank\Desktop\developer_project\devscope-api\target\devscope-api-0.1.0-SNAPSHOT.jar
+-d
+C:\Users\amank\Desktop\developer_project\scratch\bench\classes
+C:\Users\amank\Desktop\developer_project\scratch\bench\LocalMetadataIndexMemoryBench.java

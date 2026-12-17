@@ -1,0 +1,57 @@
+# Build output and reports
+target/
+**/target/
+*.class
+*.log
+surefire-reports/
+**/surefire-reports/
+failsafe-reports/
+**/failsafe-reports/
+
+# Maven wrapper / local caches
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE and editor metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS and machine-specific artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# DevScope local runtime data, temporary evidence, reports, keys, and logs
+.devscope/
+*.dse
+*.dse.tmp
+local-hmac.key
+*.key
+logs/
+reports/
+evidence/
+tmp/
+temp/
+scratch/output/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local configuration and secrets
+*.local
+*.local.*
+*.secret
+*.secrets
+*.env
+*.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+application-local.properties
+
+scratch/bench/*.hprof
